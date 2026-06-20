@@ -10,7 +10,7 @@ layout: default
     {% include image.html url="/assets/images/profile_home.jpg" width=300 height=600 align="left" %}
     <p> 
         
-        I am a final year PhD student in <a href="https://www.rit.edu/computing/study/computing-and-information-sciences-phd" target="_blank" rel="noopener noreferrer">Computing and Information Science</a> at <a href="https://www.rit.edu/" target="_blank" rel="noopener noreferrer">Rochester Institute of Technology (RIT)</a>, working with <a href="https://ruililuci.com/" target="_blank" rel="noopener noreferrer">Prof. Rui Li</a> in the Lab of Use-Inspired Computational Intelligence (LUCI). Before starting my PhD, I completed my undergraduate in <a href="http://doece.pcampus.edu.np/" target="_blank" rel="noopener noreferrer"> Electronics and Communication Engineering</a> at <a href="https://pcampus.edu.np/" target="_blank" rel="noopener noreferrer">Pulchowk Campus, IOE</a>, Nepal. I am generally interested in machine learning, mathematics, and physics.
+        I am an Applied Scientist at Amazon. I earned my PhD in <a href="https://www.rit.edu/computing/study/computing-and-information-sciences-phd" target="_blank" rel="noopener noreferrer">Computing and Information Science</a> at <a href="https://www.rit.edu/" target="_blank" rel="noopener noreferrer">Rochester Institute of Technology (RIT)</a>, working with <a href="https://ruililuci.com/" target="_blank" rel="noopener noreferrer">Prof. Rui Li</a> in the Lab of Use-Inspired Computational Intelligence (LUCI). Before starting my PhD, I completed my undergraduate in <a href="http://doece.pcampus.edu.np/" target="_blank" rel="noopener noreferrer"> Electronics and Communication Engineering</a> at <a href="https://pcampus.edu.np/" target="_blank" rel="noopener noreferrer">Pulchowk Campus, IOE</a>, Nepal. I am generally interested in machine learning, mathematics, and physics.
     <br>
     <h2>
  <b>Research</b>
@@ -23,6 +23,14 @@ My general research interest lies in probabilistic and generative models, broadl
  </h2>
  <div class="updates" style="height: 21em; overflow-y: scroll;">
      <table>
+    <tr>
+        <td><b>June, 2026</b></td>
+        <td> Successfully defended my PhD dissertation titled "Towards Efficient and High-Fidelity Generative Models".
+    </tr> 
+     <tr>
+        <td><b>April, 2026</b></td>
+        <td> Returned to Amazon in a full-time role as an Applied Scientist.
+    </tr>    
     <tr>
         <td><b>Jan, 2026</b></td>
         <td> Our paper <a href="https://openreview.net/forum?id=cZqAk87Lu4" target="_blank" rel="noopener noreferrer">"Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View"</a> is accepted in <b>International Conference on Learning Representations (ICLR 2026)</b> - <b>Paribesh Regmi</b>; Sandesh Ghimire; Rui Li</td>
