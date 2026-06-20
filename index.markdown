@@ -25,7 +25,7 @@ My general research interest lies in probabilistic and generative models, broadl
     <table>
     <tr>
         <td><b>June, 2026</b></td>
-        <td> Successfully defended my PhD dissertation titled "Towards Efficient and High-Fidelity Generative Models". </td>
+        <td> Successfully defended my PhD dissertation titled "Towards Efficient and High-Fidelity Diffusion Generative Models". </td>
     </tr> 
      <tr>
         <td><b>April, 2026</b></td>
