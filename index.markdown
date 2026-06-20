@@ -22,14 +22,14 @@ My general research interest lies in probabilistic and generative models, broadl
  <b>News</b>
  </h2>
  <div class="updates" style="height: 21em; overflow-y: scroll;">
-     <table>
+    <table>
     <tr>
         <td><b>June, 2026</b></td>
-        <td> Successfully defended my PhD dissertation titled "Towards Efficient and High-Fidelity Generative Models".
+        <td> Successfully defended my PhD dissertation titled "Towards Efficient and High-Fidelity Generative Models". </td>
     </tr> 
      <tr>
         <td><b>April, 2026</b></td>
-        <td> Returned to Amazon in a full-time role as an Applied Scientist.
+        <td> Returned to Amazon role as a full-time Applied Scientist. </td>
     </tr>    
     <tr>
         <td><b>Jan, 2026</b></td>
