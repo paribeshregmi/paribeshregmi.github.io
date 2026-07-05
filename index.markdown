@@ -29,7 +29,7 @@ My general research interest lies in probabilistic and generative models, broadl
     </tr> 
      <tr>
         <td><b>April, 2026</b></td>
-        <td> Returned to Amazon role as a full-time Applied Scientist. </td>
+        <td> Returned to Amazon as a full-time Applied Scientist. </td>
     </tr>    
     <tr>
         <td><b>Jan, 2026</b></td>
