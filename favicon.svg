@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PR">
+  <title>PR</title>
+  <rect width="64" height="64" rx="14" fill="#a63e21"/>
+  <path fill="#fdfcf9" fill-rule="evenodd" d="M 8 49 V 15 H 19 C 27 15 31 19 31 26 C 31 33 26 37 19 37 H 15 V 49 Z M 15 21 V 31 H 19 C 23 31 24 29 24 26 C 24 23 23 21 19 21 Z M 34 49 V 15 H 45 C 53 15 57 19 57 26 C 57 31 54 34 50 36 L 59 49 H 51 L 43 37 H 41 V 49 Z M 41 21 V 31 H 45 C 49 31 50 29 50 26 C 50 23 49 21 45 21 Z"/>
+</svg>

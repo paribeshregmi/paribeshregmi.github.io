@@ -1,4 +1,5 @@
 ---
+published: false
 layout: page
 title: Curriculum Vitae
 permalink: /curriculum-vitae/
